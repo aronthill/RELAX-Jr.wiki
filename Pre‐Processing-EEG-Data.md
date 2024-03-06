@@ -1,3 +1,7 @@
 ### RELAX-Jr Parameter Options
 
-<img width="1184" alt="Preprocess_window" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/400a609b-aa38-40a2-83cb-4eeff36a0c0f">
+When "Preprocess EEG data" is selected, RELAX-Jr provides a window to set a number of parameters for use while cleaning the data.
+
+The default parameters were rigorously tested in our study of RELAX-Jr performance in a large neurodevelopmental dataset. We therefore recommend the use of these defaults for most purposes. 
+
+<img width="1336" alt="RELAX_Param_Window" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/e87580a4-a56b-4974-aa11-787ffb48f65e">
