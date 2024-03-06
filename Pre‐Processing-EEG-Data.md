@@ -64,4 +64,15 @@ You can set RELAX-Jr to perform no independent component analysis (ICA), to subt
 ### ICA Method:
 Which ICA algorithm you would like to use if performing ICA. By default RELAX-Jr implements the PICARD algorithm. This algorithm shows state-of-the-art speed of convergence, while maintaining good performance. We therefore recommend this method. However, the use may also select another option, if preferred. 
 
+### Does the data contain blinks?
+Sets the likelihood that the data contain blinks. If the data are likely to contain blinks, RELAX-Jr will attempt to find and mark them so that outlier detection sections can be adjusted based on the presence of these blinks. If the data is less likely to contain blinks, RELAX-Jr will check for them, but will continue with cleaning without marking them if it cannot find them.
+
+### Blink affected electrodes:
+Specifies which electrodes will have been affected by blinks. Set frontal electrodes near the eyes here. These electrodes are averaged then voltage deviations in this average exceeding a certain threshold are marked as blinks.
+
+**Check your data and set the electrode labels here to match your system, otherwise RELAX may not detect the electrodes you are trying to specify. Please also note, that, by default, the electrodes listed are in 10-20 system nomenculature. However, by default, Geodesic Sensor Net caps use numbered channel names. It is therefore important to check that the sensor names you include correctly match the naming convention of your system.**
+
+### Left and Right sided HEOG electrodes:
+Specifies horizontal eye movement affected electrodes. Specify these in order from most preferred to least preferred. Because these electrodes are also commonly affected by muscle activity, they are more often removed than other electrodes. Specifying a reasonable list of these electrodes allows RELAX-Jr to move to using the next electrode on the list if the first electrode in the list is not available. RELAX-Jr checks whether voltages at each of these electrodes shifts by X MAD from the median (set below), with voltage shifts in the opposite direction on the opposite side of the head. If this threshold is exceeded for a certain amount of time, the period is marked as containing a horizontal eye movement.
+
 
