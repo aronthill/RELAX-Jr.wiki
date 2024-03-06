@@ -1,6 +1,6 @@
 **RELAX-Jr (The Reduction of Electroencephalographic Artifacts for Juvenile Recordings) <br>**
 
-RELAX-Jr is an EEG artifact reduction toolbox specifically designed for neural recordings from children. RELAX-Jr cleans eye blinks, movement related artificat, muscle activity, and all other types of artifacts common in EEG data. It is most appropriate for data recorded using Geodesic Sensor Net caps at a sampling rate of ≥150Hz with ≥32 electrodes.
+RELAX-Jr is an EEGLAB extension (toolbox) designed for pre-processing EEG data recorded from children. RELAX-Jr enables automated reduction of many common artifacts on the EEG record including eye blinks and eye movement, muscle activity, and line noise. It is most appropriate for data recorded using Geodesic Sensor Net caps at a sampling rate of ≥150Hz with ≥32 electrodes.
 
 If you use RELAX-Jr in your work, please cite the following manuscripts:
 
