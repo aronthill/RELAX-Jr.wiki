@@ -1,4 +1,4 @@
-### RELAX-Jr Parameter Options
+## RELAX-Jr Parameter Options
 
 When "Preprocess EEG data" is selected, RELAX-Jr provides a window to set a number of parameters for use while cleaning the data.
 
