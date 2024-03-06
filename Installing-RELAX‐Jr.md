@@ -1,5 +1,4 @@
-### Installing RELAX-Jr
-
+### Downloading RELAX-Jr
 RELAX-Jr can be installed by downloading the .zip file from the GitHub release, then unzipping this file into your EEGLAB plugins folder. Alternatively, RELAX-Jr can be installed directly from the EEGLAB _manage extensions_ menu (File > Manage EEGLAB extensions > search for RELAX).
 
 ### Installing Dependencies
