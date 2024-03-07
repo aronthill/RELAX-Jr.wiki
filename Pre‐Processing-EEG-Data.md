@@ -38,7 +38,7 @@ After the step where electrodes are deleted if they contain too many extreme art
 ### Extreme Outlier Detection Thresholds, applied to each 1s period:
 These thresholds are set for RELAX-Jr to first check which electrodes should be deleted as bad, then which periods of the data should be rejected as bad.
 
-_Absolute Voltage Shift:_ If the maximum voltage minus the minimum voltage within a 1s period exceeds this value, the 1s period is marked as containing an extreme artifact, and is to be rejected.
+_Absolute Voltage Shift_: If the maximum voltage minus the minimum voltage within a 1s period exceeds this value, the 1s period is marked as containing an extreme artifact, and is to be rejected.
 
 _Improbable Voltage Distribution:_ This checks the probability of the distribution of voltages found in the epoch (like a histogram of the frequency of each voltage). If the distribution of voltages is more standard deviations from the mean than the value set here, the 1s period is marked as containing an extreme artifact, and is to be rejected.
 
