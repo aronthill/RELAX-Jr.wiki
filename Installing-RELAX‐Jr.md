@@ -14,7 +14,7 @@ You will also need to install several dependencies to allow RELAX-Jr to work:
 
 5. [Adjusted ADJUST](https://github.com/ChildDevLab/MADE-EEG-preprocessing-pipeline/tree/master/adjusted_adjust_scripts). Unzip into the EEGLAB plugins folder.  
 
-6. The MATLAB Wavelet Toolbox and Signal Processing Toolbox. These can be installed from within MATLAB by clicking the "Add-ons" button in the toolbar at the top of the window, and searching for "wavelet toolbox" and "signal processing toolbox" in the search bar of the Add-On explorer window that pops up. To check if these are already installed on your version of MATLAB type 'ver' (without the quotation marks) into the MATLAB command window. We also recommend that the Image Processing Toolbox is also installed. 
+6. The MATLAB _Wavelet Toolbox_ and _Signal Processing Toolbox_. These can be installed from within MATLAB by clicking the "Add-ons" button in the toolbar at the top of the window, and searching for "wavelet toolbox" and "signal processing toolbox" in the search bar of the Add-On explorer window that pops up. To check if these are already installed on your version of MATLAB type 'ver' (without the quotation marks) into the MATLAB command window. We also recommend that the _Image Processing Toolbox_ is also installed. 
 
 
 ### Optional Dependencies 
