@@ -1,5 +1,6 @@
 
-![RELAXJr_logo](https://github.com/aronthill/RELAX-Jr/assets/31600263/f3a78fdf-4299-4c6b-a2ee-cebb94804f0c)
+![RELAXJr_stuff](https://github.com/aronthill/RELAX-Jr/assets/31600263/881036ac-d138-4e0d-8386-567c42e27219)
+
 
 **RELAX-Jr (The Reduction of Electroencephalographic Artifacts for Juvenile Recordings) <br>**
 
