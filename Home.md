@@ -1,5 +1,7 @@
+<p align="center">
+<img width="600" alt="RELAXJr_head" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/9ddc7b8b-76dd-4602-9bb9-f022bb5486fb">
+</p>
 
-![RELAXJr_header](https://github.com/aronthill/RELAX-Jr/assets/31600263/de58b054-adb0-4820-80e1-5b73396aaec6)
 
 **RELAX-Jr (The Reduction of Electroencephalographic Artifacts for Juvenile Recordings) <br>**
 
