@@ -1,5 +1,5 @@
 <p align="center">
-<img width="500" alt="RELAXJr_head" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/9ddc7b8b-76dd-4602-9bb9-f022bb5486fb">
+<img width="450" alt="RELAXJr_head" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/9ddc7b8b-76dd-4602-9bb9-f022bb5486fb">
 </p>
 
 
