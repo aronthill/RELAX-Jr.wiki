@@ -13,4 +13,3 @@ If you use RELAX-Jr in your work, please cite the following manuscripts:
 
 [INSERT CITATION HERE]
 
-<img width="1099" alt="Screenshot 2024-03-09 at 2 32 08 pm" src="https://github.com/aronthill/RELAX-Jr/assets/31600263/4a9d42a8-cbb4-4004-9a72-f9cf99558578">
