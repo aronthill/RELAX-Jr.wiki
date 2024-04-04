@@ -9,7 +9,7 @@ RELAX-Jr is an EEGLAB extension (toolbox) designed for pre-processing EEG data r
 
 Please note: RELAX-Jr is designed for EEG recorded from children. If you plan to pre-process adult EEG data, we recommend using the [RELAX](https://github.com/NeilwBailey/RELAX/releases) pipeline instead.  
 
-If you use RELAX-Jr in your work, please cite the following manuscripts:
+If you use RELAX-Jr in your work, please cite the following manuscript:
 
-[INSERT CITATION HERE]
+Hill AT., Enticott, PG., Fitzgerald, PB., Bailey, NW. RELAX-Jr: An Automated Pre-Processing Pipeline for Developmental EEG Recordings. _bioRxiv_, 2024.04.02.587846; doi: https://doi.org/10.1101/2024.04.02.587846
 
